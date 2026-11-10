@@ -8,7 +8,7 @@ In the EAS 911 settings, make sure COM3 is configured for `DTMF INTERFACE` and p
 
 ## DTMF Commands
 
-Commands below are provided by _Cable_.
+Commands below are provided by _[Cable](https://cctl.me)_.
 
 ```TFT EAS 911 COM 3 Commands:
 FORMAT: *PPPXX#
@@ -106,3 +106,11 @@ Event codes are from the EAS 911+ manual.
 | VOW | Volcano Warning | 48 |
 | WSA | Winter Storm Watch | 49 |
 | WSW | Winter Storm Warning | 50 |
+
+## Audio Wiring
+
+The EAS 943 has two sets of audio connections on the back: EAS audio in/out and receiver audio in/out.
+
+Receiver out from the EAS 943 can be connected to one of the inputs on the EAS 911 (may need to be Input 1) and the receiver in of the EAS 943 can be wired to the audio out of the EAS 911. This should allow recording and playback of audio for an event.
+
+The exact purpose of the EAS in/out are not entirely known, but it may be some type of passthrough for an EAS audio input to the EAS 911.
