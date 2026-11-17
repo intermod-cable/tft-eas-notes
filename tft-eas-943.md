@@ -1,6 +1,6 @@
 # TFT EAS 943
 
-The TFT EAS 943 is a telephone controller that can interface directly with the EAS 911 via a user calling in by telephone.
+The TFT EAS 943 is a telephone access unit that can interface directly with the EAS 911 via a user calling in by telephone who enters commands via DTMF.
 
 The RJ11 jack on the 943 needs to be connected to a telephone network of some kind, and the DE-9 port should be connected to the COM3 port on the EAS 911 with a straight-through cable.
 
